@@ -34,7 +34,7 @@ import play.api.test.Helpers._
 class PlatformIntegrationSpec extends AnyWordSpecLike with Matchers with GuiceOneAppPerTest {
   implicit def mat: Materializer = app.injector.instanceOf[Materializer]
 
-  "paye-des-stub" should {
+  "paye-ip-stub" should {
 
     "provide definition endpoint" in {
       val description: String = "Lets you set up test data for the Individual PAYE APIs: " +

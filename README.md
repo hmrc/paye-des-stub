@@ -1,6 +1,8 @@
-# PAYE DES Stub
+# PAYE Integration Platform Stub
 
-The PAYE DES Stub is a service to support stateful sandbox testing in the
+Integration Platform refers to both old DES and new HIP platform, DES APIs are being migrated to HIP APIs while ensuring API specifications remain unchanged. As a result same set of stubs can support both DES and HIP integrations supporting a stateful sandbox, hence renaming this stub to a common term instead of creating a new repository to host HIP specific stubs
+
+The PAYE Integration Platform Stub is a service to support stateful sandbox testing in the
 External Test environment. It stubs the behaviour of downstream in order that an API microservice
 is able to implement only a single set of routes regardless of whether it is being called
 in a test or production environment.
@@ -120,8 +122,7 @@ curl -X GET http://localhost:9689/self-assessment-prepop/individual/2234567890/t
 
 ## Viewing Documentation
 ### Locally
-- Run PAYE DES stub and other required services with the script:
-
+- Run PAYE Integration Platform stub and other required services with the script:
     ```bash
      ./run_local_preview_documentation.sh
     ```
