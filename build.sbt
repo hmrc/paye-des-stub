@@ -1,6 +1,6 @@
 import uk.gov.hmrc.DefaultBuildSettings.itSettings
 
-lazy val appName = "paye-des-stub"
+lazy val appName = "paye-ip-stub"
 
 ThisBuild / scalaVersion := "3.4.2"
 ThisBuild / majorVersion := 0
